@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated outputs
+plots/
+collected_csvs/
+data.zip
+*.png
+
+# Local/raw data
+data/
+
+# Temp / lock files
+.~lock*
+.DS_Store
